@@ -4,3 +4,10 @@ target/
 .env
 *.log
 .DS_Store
+node_modules/
+dist/
+android/**/build/
+android/.gradle/
+android/local.properties
+*.apk
+!ionic-app/AppUniversidades.apk
