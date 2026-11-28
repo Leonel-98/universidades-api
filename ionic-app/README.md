@@ -1,6 +1,10 @@
 # AppUniversidades (Ionic + Vue 3 + Capacitor)
 
-App móvil Android del **Ejercicio 2 · Universidades**. Consume el backend de este repositorio (Spring Boot, carpeta `src/`) y está organizada con **arquitectura hexagonal**.
+App móvil Android del **Ejercicio 2 · Universidades**. Consume el backend Node + Express + PostgreSQL de este repositorio (carpeta [`backend-node/`](../backend-node/README.md)), desplegado en Render, y está organizada con **arquitectura hexagonal**.
+
+- **Backend en producción:** https://universidades-api.onrender.com
+- **APK:** [`AppUniversidades.apk`](AppUniversidades.apk)
+- **Video:** ver la sección *Video* al final
 
 ## Requisitos de la actividad
 
@@ -73,6 +77,26 @@ En **Android Studio**: `File > Open` → `ionic-app/android` → JDK 21 → espe
 `android/app/build/outputs/apk/debug/app-debug.apk`; cópialo como `ionic-app/AppUniversidades.apk`.
 
 Probar: instalar en BlueStacks o celular y recorrer registro, login, CRUD de ambas tablas, 4 reportes, GPS y agitar.
+
+## Capturas de la app
+
+Capturas tomadas en tamaño de celular (390 × 844) con la app compilada y el backend de este repositorio ejecutándose en local con datos de ejemplo. Las pantallas de login, registro, recuperar clave, menú, CRUD y reportes son las mismas que se ven en el APK.
+
+| | | |
+|---|---|---|
+| ![Login](docs/capturas/01-login.png) | ![Registro](docs/capturas/02-registro.png) | ![Recuperar clave](docs/capturas/04-recuperar-clave.png) |
+| Login | Registro | Recordar clave |
+| ![Menú](docs/capturas/05-menu.png) | ![Países](docs/capturas/06-paises-lista.png) | ![País nuevo](docs/capturas/07-pais-formulario.png) |
+| Menú | CRUD Países | Formulario de país |
+| ![Universidades](docs/capturas/09-universidades-lista.png) | ![Universidad con GPS](docs/capturas/10-universidad-formulario-gps.png) | ![Reporte por ciudad](docs/capturas/11-reporte-universidades-ciudad.png) |
+| CRUD Universidades | Formulario con GPS | Reporte por ciudad |
+| ![Reporte por carreras](docs/capturas/12-reporte-universidades-carreras.png) | ![Países por nombre](docs/capturas/13-reporte-paises-nombre.png) | ![Países por idioma](docs/capturas/14-reporte-paises-idioma.png) |
+| Reporte por carreras | Países por nombre | Países por idioma |
+
+## Pruebas
+
+- App: `npm run test` → **41 pruebas** aprobadas (dominio, casos de uso y adaptadores).
+- Backend: `cd backend-node && npm test` → **27 pruebas** aprobadas.
 
 ## Video
 
