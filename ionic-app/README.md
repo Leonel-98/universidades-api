@@ -6,6 +6,8 @@ App móvil Android del **Ejercicio 2 · Universidades**. Consume el backend Node
 - **APK:** [`AppUniversidades.apk`](AppUniversidades.apk)
 - **Video:** ver la sección *Video* al final
 
+> **Nota:** el backend usa el plan gratuito de Render y se duerme tras unos minutos sin uso. Si la primera petición muestra "No se pudo conectar con el servidor", espera cerca de un minuto (o abre https://universidades-api.onrender.com en el navegador) y vuelve a intentar.
+
 ## Requisitos de la actividad
 
 | Requisito | Dónde está |
